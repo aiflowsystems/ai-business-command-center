@@ -1,0 +1,24 @@
+AI Business Command Center Report
+
+Business Health
+===============
+
+Health Score: 80.3
+Status: Healthy
+Strong Categories: 4
+Weak Categories: 2
+
+Business Alerts
+===============
+
+Alert: Projects requires attention.
+Alert: Inventory requires attention.
+
+Recommendations
+===============
+
+Maintain strong performance in Recruiting.
+Create an improvement plan for Projects.
+Maintain strong performance in Finance.
+Create an improvement plan for Inventory.
+Maintain strong performance in Operations.
